@@ -1,0 +1,14 @@
+# Personal network configuration
+sanctuary-network.ini
+
+# Local backups
+backups/
+
+# Windows and accidental temporary files
+desktop.ini
+NUL
+%NETWORK_CONFIG%
+
+# Runtime logs and temporary files
+*.log
+*.tmp

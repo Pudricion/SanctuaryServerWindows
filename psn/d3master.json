@@ -1,0 +1,12 @@
+{
+  "listen": "0.0.0.0:31313",
+  "relay": "0.0.0.0:3478",
+  "web_listen": "",
+  "signaling_listen": "",
+  "users": "",
+  "max_clients": 128,
+  "max_rooms": 128,
+  "cert": "",
+  "key": "",
+  "plaintext": false
+}

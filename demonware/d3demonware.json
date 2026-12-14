@@ -1,0 +1,12 @@
+{
+    "lobby_listen":  "0.0.0.0:3074",
+    "auth_listen":  "0.0.0.0:31316",
+    "stun_listen":  "0.0.0.0:31317",
+    "stun_alternate_listen":  "0.0.0.0:31318",
+    "public_ip":  "10.120.91.185",
+    "master_url":  "http://127.0.0.1:31315",
+    "max_clients":  128,
+    "max_rooms":  128,
+    "publisher_dir":  "publisher",
+    "state_dir":  "state"
+}
