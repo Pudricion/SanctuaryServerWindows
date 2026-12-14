@@ -154,6 +154,8 @@ This is an experimental Windows adaptation. Feedback, bug reports, and compatibi
 
 ## License
 
-This repository retains the original project's licensing and copyright notices and includes the GNU General Public License, Version 2 (GPL-2.0), along with the original source code.
+This Windows distribution retains the original project's licensing and copyright notices and includes the GNU General Public License, Version 2 (GPL-2.0).
+
+The corresponding original source code is preserved in the [`source-code` branch](https://github.com/Pudricion/SanctuaryServerWindows/tree/source-code).
 
 Please preserve the original authors' credits, license information, and applicable third-party notices when redistributing or modifying the project.
